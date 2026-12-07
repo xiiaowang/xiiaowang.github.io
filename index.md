@@ -196,7 +196,7 @@ Mathematical Research</a></font>
   </li>
   <br/>
   <li><font size="3" face="Georgia"> <a>Payoff-Aware Prediction of Population Game Dynamics</a></font>
-    <br/><font size="3">with Kang Wang and Renzhe Xu</font>,
+    <br/><font size="3">with Kang Wang, Bo Li and Renzhe Xu</font>,
     <br/><font size="3" color="maroon">NeurIPS 2026</font>.
   </li>
   <br/>
