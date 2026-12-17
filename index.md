@@ -189,6 +189,11 @@ details > summary {
 <details markdown="1">
 <summary><strong>Publications</strong></summary>
 <ul>
+  <li><font size="3" face="Georgia"> <a>Fixed Dimension Matters: Tight Complexity and Computational Hardness for Higher-Order Smooth Nonconvex Stationarity</a></font>
+    <br/><font size="3">with Weiming Ou</font>,
+    <br/><font size="3" color="maroon">ICLR 2027</font>.
+  </li>
+  <br/>
   <li><font size="3" face="Georgia"> <a href="https://arxiv.org/pdf/2611.21299v1">Turing Agent: Agentic Formal Verification for
 Mathematical Research</a></font>
     <br/><font size="3">with Shuyue Hu et al.</font>,
