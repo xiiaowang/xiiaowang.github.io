@@ -189,6 +189,11 @@ details > summary {
 <details markdown="1">
 <summary><strong>Publications</strong></summary>
 <ul>
+  <li><font size="3" face="Georgia"> <a>Steering Follow-the-Regularized-Leader Learners to Stackelberg Outcomes under Action Feedback</a></font>
+    <br/><font size="3">with Junyue Zhang, Xinxiang Guo and Yifen Mu</font>,
+    <br/><font size="3" color="maroon">AAMAS (Findings) 2027</font>.
+  </li>
+  <br/>
   <li><font size="3" face="Georgia"> <a>Fixed Dimension Matters: Tight Complexity and Computational Hardness for Higher-Order Smooth Nonconvex Stationarity</a></font>
     <br/><font size="3">with Weiming Ou</font>,
     <br/><font size="3" color="maroon">ICLR 2027</font>.
