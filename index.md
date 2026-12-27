@@ -297,7 +297,8 @@ Guarantee, and Fixed-Dimensional Improvements</a></font>
   <li><font size="3" face="Georgia"><a href="assets/AdaGrad_Saddles.pdf">AdaGrad Avoids Saddle Points</a></font>,  
      <br/><font size="3">with Kimon Antonakopoulos, Panayotis Mertikopoulos and Georgios Piliouras</font>,
         <br/> <font size="3" color="maroon">ICML 2022</font>. 
-    <br/> <font size="3" color="red"> (A mistake has been found, correction needed!) </font>
+    <br/> <font size="3" color="red"> (The original paper contains a mistake in proving the key stable manifold result. Thanks Andreea-Alexandra Musat and Nicolas Boumal for pointing this out in March, 2024. The mistake has been fixed and original results have been improved by Trung Tuyen Truong in December 2026 after iterative interactions and Claude.) </font>
+    <br/><font size="3" face="Georgia"><a href="assets/AdaGrad_Saddles.pdf">Saddle-point avoidance for AdaGrad via an autonomous lift</a></font>
     </li>
   <br/>
   <li> <font size="3" face="Georgia"> <a href="https://arxiv.org/abs/2204.11407">Accelerated Multiplicative Weights Update Avoids Saddle Points almost always</a></font>,
